@@ -37,11 +37,10 @@
       "name": "Mizan Photo Editor",
       "image": "photo_editor.png",
       "enabled": true,
-      "type": "msi",
-      "version": "1.0.0",
-      "url": "https://github.com/Mizanurt1/mizan-software/releases/download/photoeditor-v1.0.0/Mizan.Photo.Editor.msi",
-      "sha256": "",
-      "exeName": "Mizan.Photo.Editor.exe",
+      "type": "exe",
+      "version": "1.4.2",
+      "url": "https://github.com/mizanurt1/mizan-software/releases/download/mizan-photo-editor-v1.4.2/mizan-photo-editor-1.4.2.exe",
+      "sha256": "0236b8bc6e164b6d1f113e0bfbfaedc1105f97f49215f98ecd665f15aec8e568",
       "launchAfterInstall": false,
       "ports": [
         {
