@@ -149,17 +149,6 @@
       "defenderExclusions": [
         "{installDir}"
       ]
-    },
-    {
-      "name": "Photoshop সমাধান",
-      "description": "ফটোশপের সমস্যার সমাধান ও C++ ইন্সটলার",
-      "enabled": true,
-      "type": "settings",
-      "launchAfterInstall": false,
-      "reviewVideo": "",
-      "driveLink": "",
-      "firewallPrograms": [],
-      "defenderExclusions": []
     }
   ]
 }
