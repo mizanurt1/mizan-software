@@ -120,19 +120,20 @@
     },
     {
       "name": "Mizan Dokan",
-      "description": "",
       "image": "dokan.png",
       "enabled": true,
       "type": "msi",
       "version": "1.0.0",
-      "url": "https://github.com/Mizanurt3/mizan-software/releases/download/Dokan-v1.0.0/Mizan.Dokan.App.msi",
-      "sha256": "",
+      "url": "https://github.com/mizanurt1/mizan-software/releases/download/mizan-dokan-v1.0.0/mizan-dokan-1.0.0.msi",
+      "sha256": "a423f8a0c996410f7c62c73994af159d1073d058b33a3edc0cdf340b0e6dc0aa",
       "launchAfterInstall": false,
-      "reviewVideo": "",
-      "driveLink": "",
+      "ports": [],
+      "firewallPrograms": [],
       "defenderExclusions": [
         "{installDir}"
-      ]
+      ],
+      "removeDefenderExclusions": [],
+      "removeFirewallRules": []
     },
     {
       "name": "MizanQuickSnapOCR",
