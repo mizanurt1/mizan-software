@@ -103,19 +103,20 @@
     },
     {
       "name": "Mizan Voter Search",
-      "description": "",
       "image": "voter_search.png",
       "enabled": true,
-      "type": "msi",
-      "version": "1.0.0",
-      "url": "https://github.com/Mizanurt1/mizan-software/releases/download/votersearch-v1.0.0/Mizan.Voter.Search.msi",
-      "sha256": "",
+      "type": "exe",
+      "version": "3.0.1",
+      "url": "https://github.com/mizanurt1/mizan-software/releases/download/mizan-voter-search-v3.0.1/mizan-voter-search-3.0.1.exe",
+      "sha256": "8cc722e6ca84c6e55496660d95a38595f6e2a119267a07ff0fb3d923f529571e",
       "launchAfterInstall": true,
-      "reviewVideo": "",
-      "driveLink": "",
+      "ports": [],
+      "firewallPrograms": [],
       "defenderExclusions": [
         "{installDir}"
-      ]
+      ],
+      "removeDefenderExclusions": [],
+      "removeFirewallRules": []
     },
     {
       "name": "Mizan Dokan",
