@@ -83,7 +83,9 @@
       ],
       "defenderExclusions": [
         "{installDir}"
-      ]
+      ],
+      "removeDefenderExclusions": [],
+      "removeFirewallRules": []
     },
     {
       "name": "Mizan Doc Auto Filler",
@@ -99,7 +101,9 @@
       "driveLink": "",
       "defenderExclusions": [
         "{installDir}"
-      ]
+      ],
+      "removeDefenderExclusions": [],
+      "removeFirewallRules": []
     },
     {
       "name": "Mizan Voter Search",
@@ -149,7 +153,9 @@
       "driveLink": "",
       "defenderExclusions": [
         "{installDir}"
-      ]
+      ],
+      "removeDefenderExclusions": [],
+      "removeFirewallRules": []
     }
   ]
 }
