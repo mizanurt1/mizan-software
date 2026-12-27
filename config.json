@@ -30,7 +30,7 @@
   "installer": {
     "version": "2.2.0",
     "url": "https://github.com/mizanurt1/mizan-software/releases/download/installer-v2.2.0/MizanurTechInstaller-2.2.0.exe",
-    "sha256": "56aa6abd2a9185ecd8fc6b0e608164a291b99febac0ffa246ec5e58cd0f3a59c"
+    "sha256": "47ae1cd568f433fba6e851e82ef3c711c780fa957fab9ff6a1ec50e4cc0844d7"
   },
   "software": [
     {
