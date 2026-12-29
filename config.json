@@ -28,9 +28,9 @@
   },
   "notice": "আগে ডাউনলোড করুন, তারপর ইন্সটল বাটনে ক্লিক করুন।",
   "installer": {
-    "version": "2.2.0",
-    "url": "https://github.com/mizanurt1/mizan-software/releases/download/installer-v2.2.0/MizanurTechInstaller-2.2.0.exe",
-    "sha256": "47ae1cd568f433fba6e851e82ef3c711c780fa957fab9ff6a1ec50e4cc0844d7"
+    "version": "2.3.0",
+    "url": "https://github.com/mizanurt1/mizan-software/releases/download/installer-v2.3.0/MizanurTechInstaller-2.3.0.exe",
+    "sha256": "fa2fcfa3bea66c001a2f6645604bb2484d3a0c1080dae66ae39ec438ccaa2ef7"
   },
   "software": [
     {
