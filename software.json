@@ -1,0 +1,132 @@
+{
+  "software": [
+    {
+      "name": "Mizan Photo Editor",
+      "description": "ছবি সম্পাদনা ও প্রিন্টের কাজ সহজে করার সফটওয়্যার। একই নেটওয়ার্কের মোবাইল থেকে ছবি কম্পিউটারে নেওয়া যায়।",
+      "image": "photo_editor.png",
+      "enabled": true,
+      "type": "exe",
+      "version": "1.4.2",
+      "url": "https://github.com/mizanurt1/mizan-software/releases/download/mizan-photo-editor-v1.4.2/mizan-photo-editor-1.4.2.exe",
+      "sha256": "0236b8bc6e164b6d1f113e0bfbfaedc1105f97f49215f98ecd665f15aec8e568",
+      "launchAfterInstall": false,
+      "reviewVideo": "https://youtu.be/oSQ4iVDibfA?si=Q7WlFWtTigsFDpxl",
+      "ports": [
+        {
+          "port": 2577,
+          "protocol": "TCP",
+          "scope": "localsubnet",
+          "ruleName": "Image Transfer Server For Mizan Photo Editor",
+          "urlReservation": true,
+          "urlPath": ""
+        }
+      ],
+      "firewallPrograms": [],
+      "defenderExclusions": [
+        "{installDir}"
+      ],
+      "removeDefenderExclusions": [],
+      "removeFirewallRules": []
+    },
+    {
+      "name": "Mizan I Copy",
+      "description": "NID ও ডকুমেন্ট কপি এবং প্রিন্টের কাজ গুছিয়ে করার সফটওয়্যার।",
+      "image": "icopy.png",
+      "enabled": true,
+      "type": "msi",
+      "version": "1.0.0",
+      "url": "https://github.com/Mizanurt1/mizan-software/releases/download/icopy-v1.0.0/Mizan.I.Copy.msi",
+      "sha256": "",
+      "launchAfterInstall": false,
+      "reviewVideo": "",
+      "driveLink": "",
+      "ports": [
+        {
+          "port": 2578,
+          "protocol": "TCP",
+          "scope": "localsubnet",
+          "ruleName": "Image Transfer Server for Mizan I Copy",
+          "urlReservation": true,
+          "urlPath": "imageTransfer/"
+        }
+      ],
+      "defenderExclusions": [
+        "{installDir}"
+      ],
+      "removeDefenderExclusions": [],
+      "removeFirewallRules": []
+    },
+    {
+      "name": "Mizan Doc Auto Filler",
+      "description": "ফর্ম ও ডকুমেন্ট পূরণের বারবার টাইপ করার কাজ কমানোর সফটওয়্যার।",
+      "image": "doc_filler.png",
+      "enabled": true,
+      "type": "msi",
+      "version": "1.0.0",
+      "url": "https://github.com/Mizanurt1/mizan-software/releases/download/docfiller-v1.0.0/Mizan.Doc.Auto.Filler.msi",
+      "sha256": "",
+      "launchAfterInstall": false,
+      "reviewVideo": "",
+      "driveLink": "",
+      "defenderExclusions": [
+        "{installDir}"
+      ],
+      "removeDefenderExclusions": [],
+      "removeFirewallRules": []
+    },
+    {
+      "name": "Mizan Voter Search",
+      "image": "voter_search.png",
+      "enabled": true,
+      "type": "exe",
+      "version": "3.1.0",
+      "url": "https://github.com/mizanurt1/mizan-software/releases/download/mizan-voter-search-v3.1.0/mizan-voter-search-3.1.0.exe",
+      "sha256": "6788e262d2535a3aa2c14cad3d447de20c325049cb0bf196184205c6afe1db5b",
+      "launchAfterInstall": true,
+      "ports": [],
+      "firewallPrograms": [],
+      "defenderExclusions": [
+        "{installDir}"
+      ],
+      "removeDefenderExclusions": [],
+      "removeFirewallRules": [],
+      "description": "PDF ভোটার তালিকা থেকে নাম, ভোটার নম্বর, পিতা-মাতার নাম বা ঠিকানা দিয়ে দ্রুত তথ্য খোঁজার সফটওয়্যার।"
+    },
+    {
+      "name": "Mizan Dokan",
+      "image": "dokan.png",
+      "enabled": true,
+      "type": "msi",
+      "version": "1.0.0",
+      "url": "https://github.com/mizanurt1/mizan-software/releases/download/mizan-dokan-v1.0.0/mizan-dokan-1.0.0.msi",
+      "sha256": "a423f8a0c996410f7c62c73994af159d1073d058b33a3edc0cdf340b0e6dc0aa",
+      "launchAfterInstall": false,
+      "ports": [],
+      "firewallPrograms": [],
+      "defenderExclusions": [
+        "{installDir}"
+      ],
+      "removeDefenderExclusions": [],
+      "removeFirewallRules": [],
+      "description": "দোকানের বেচাকেনা ও হিসাব রাখার সফটওয়্যার।"
+    },
+    {
+      "name": "MizanQuickSnapOCR",
+      "description": "স্ক্রিন বা ছবি থেকে লেখা তুলে নেওয়ার (OCR) সফটওয়্যার।",
+      "image": "quicksnap.png",
+      "enabled": true,
+      "type": "zip",
+      "version": "1.0.0",
+      "url": "https://github.com/Mizanurt1/mizan-software/releases/download/quicksnap-v1.0.0/MizanQuickSnapOCR.zip",
+      "sha256": "",
+      "launchAfterInstall": true,
+      "reviewVideo": "",
+      "driveLink": "",
+      "defenderExclusions": [
+        "{installDir}"
+      ],
+      "removeDefenderExclusions": [],
+      "removeFirewallRules": []
+    }
+  ]
+}

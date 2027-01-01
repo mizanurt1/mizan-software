@@ -1,0 +1,18 @@
+{
+  "apps": [
+    {
+      "name": "Mizan Voter Search Mobile App",
+      "kind": "app",
+      "description": null,
+      "image": "https://raw.githubusercontent.com/mizanurt1/mizan-software/main/images/639341268938761634.png",
+      "enabled": true,
+      "version": "3.1.0",
+      "url": "https://github.com/mizanurt1/mizan-software/releases/download/app-mizan-voter-search-mobile-app-v3.1.0/mizan-voter-search-mobile-app-3.1.0.apk",
+      "sha256": "b7cc27f9ef011f03deae5802733d0e4c6a376bea79f29a13ad7337b4ce976473",
+      "video": null,
+      "price": null,
+      "trialKey": "6641-719F-5C80-B0D0-C383",
+      "features": []
+    }
+  ]
+}
